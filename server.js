@@ -1,0 +1,7 @@
+const express = require('express');
+const path = require('path');
+const app = express();
+app.use(express.static(path.join(_dirname,'public')));
+const PORT = process.env.PORT || 3000;
+app.listen(PORT,()=>{
+console.log('server is running on http://localhost:${PORT}');});

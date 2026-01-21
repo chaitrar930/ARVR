@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lab 4 - A-Frame 3D Model</title>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+</head>
+
+<body>
+  <a-scene>
+
+    <!-- Camera -->
+    <a-entity position="0 1.6 4">
+      <a-camera></a-camera>
+    </a-entity>
+
+    <!-- Lights -->
+    <a-light type="directional" position="1 1 1" intensity="0.8"></a-light>
+    <a-light type="ambient" intensity="0.5"></a-light>
+
+    <!-- Red rotating box -->
+    <a-box 
+      position="0 1 -3"
+      rotation="0 45 0"
+      color="red"
+      animation="property: rotation; to: 0 90 0; loop: true; dur: 1000">
+    </a-box>
+
+    <!-- Green rotating box -->
+    <a-box 
+      position="2 1 -3"
+      rotation="0 0 45"
+      color="green"
+      animation="property: rotation; to: 0 90 0; loop: true; dur: 2000">
+    </a-box>
+
+    <!-- NEW: Blue rotating sphere -->
+    <a-sphere
+      position="-2 1 -3"
+      radius="0.6"
+      color="blue"
+      animation="property: rotation; to: 0 360 0; loop: true; dur: 3000">
+    </a-sphere>
+
+    <a-pyramid>
+      position="-2 1 -3"
+      radius="0.6"
+      color="blue"
+      animation="property: rotation; to: 0 360 0; loop: true; dur: 3000">
+    </a-pyramid>
+
+    <!-- Ground plane -->
+    <a-plane
+      position="0 0 -4"
+      rotation="-90 0 0"
+      width="10"
+      height="10"
+      color="#7BC8A4">
+    </a-plane>
+
+  </a-scene>
+</body>
+</html>
